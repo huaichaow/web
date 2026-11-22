@@ -1,6 +1,6 @@
 // Offline cache for PS Online. The build writes the list of files and a version below.
-const VERSION = '96abc3551e77';
-const PRECACHE = ["assets/CameraRawDialog-DeIafGf5.js","assets/ContentAwareFillDialog-BzVymTT1.js","assets/KeyboardShortcutsDialog-CdMR6-VT.js","assets/LiquifyDialog-DE7zkbOn.js","assets/VanishingPointDialog-B8TpbYJh.js","assets/contentAware.worker-CCUqZT5J.js","assets/gif-CuqZ-fcN.js","assets/index-DDc7YEb6.js","assets/index-DSS-YZfY.css","assets/psd-DlCzd7AQ.js","assets/svg-C_Mmi09J.js","icon-maskable.svg","icon.svg","./","manifest.webmanifest"];
+const VERSION = '8263eb9fd15e';
+const PRECACHE = ["assets/CameraRawDialog-CZp8x1Zb.js","assets/ContentAwareFillDialog-DjNcstmy.js","assets/KeyboardShortcutsDialog-BABj3AY0.js","assets/LiquifyDialog-kQB9M64A.js","assets/VanishingPointDialog-Cp_yfRDZ.js","assets/contentAware.worker-CCUqZT5J.js","assets/gif-DYW3QGX7.js","assets/index-COx70KHW.js","assets/index-DSS-YZfY.css","assets/psd-DTue5J9r.js","assets/svg-upEvPNpC.js","icon-maskable.svg","icon.svg","./","manifest.webmanifest"];
 const CACHE = `ps-online-${VERSION}`;
 
 self.addEventListener('install', (e) => {
