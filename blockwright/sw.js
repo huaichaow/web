@@ -6,14 +6,14 @@
  * - Cross-origin requests (map tiles, Overpass, elevation tiles, multiplayer) are not touched.
  * - A new version waits until every tab is closed, so a running game never mixes versions.
  */
-const VERSION = "1b1758a63eaa";
+const VERSION = "bd35c81b0958";
 const PRECACHE = [
   "./",
-  "./assets/genWorker-Dx1IIktn.js",
+  "./assets/genWorker-D0CeouUY.js",
   "./assets/index-B-5pZNCy.css",
-  "./assets/index-ClWJ-FzD.js",
-  "./assets/mapcore_wasm_bg-CTktFJ5n.wasm",
-  "./assets/meshWorker-CfGoqQNp.js",
+  "./assets/index-CAGEUPSn.js",
+  "./assets/mapcore_wasm_bg-DVRbGr5r.wasm",
+  "./assets/meshWorker-DAx09Bh5.js",
   "./favicon.svg",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
